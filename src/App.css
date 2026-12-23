@@ -1,0 +1,266 @@
+.app {
+  max-width: 760px;
+  margin: 30px auto;
+  padding: 20px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.header p {
+  margin: 0;
+  color: #666;
+}
+
+/* Общая статистика */
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.stat {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.stat-number {
+  font-weight: bold;
+}
+
+.stat-label {
+  color: #555;
+}
+
+/* Добавление фильма */
+
+.panel {
+  margin-bottom: 24px;
+}
+
+.panel h2,
+.section-heading h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.add-form {
+  display: flex;
+  gap: 8px;
+}
+
+input {
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  background: white;
+  color: #222;
+}
+
+.add-form input {
+  flex: 1;
+}
+
+.button,
+.filter-button {
+  padding: 7px 10px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  background: #eee;
+  color: #222;
+}
+
+.button:hover,
+.filter-button:hover {
+  background: #ddd;
+}
+
+.button-primary {
+  background: #e8eef5;
+  border-color: #9aaec5;
+}
+
+.button-primary:hover {
+  background: #d8e3ef;
+}
+
+.error {
+  margin: 8px 0;
+  color: #b42318;
+}
+
+/* Поиск и фильтры */
+
+.section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.results-count {
+  color: #666;
+  font-size: 12px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.filter-button.active {
+  border-color: #555;
+  background: #d9d9d9;
+}
+
+.search-input {
+  width: 220px;
+}
+
+/* Список фильмов */
+
+.movie-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.movie-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.movie-info h3 {
+  margin: 5px 0;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.movie-info p {
+  margin: 0;
+  color: #777;
+  font-size: 12px;
+}
+
+.badge {
+  font-size: 12px;
+}
+
+.badge-planned {
+  color: #666;
+}
+
+.badge-watched {
+  color: #28743b;
+}
+
+.movie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.button-delete {
+  color: #a12622;
+}
+
+.empty-state {
+  padding: 24px 0;
+  text-align: center;
+  color: #666;
+}
+
+.empty-state h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+/* Тёмная тема */
+
+body {
+  background: #181818;
+  color: #eee;
+}
+
+.app {
+  background: #222;
+  border-color: #444;
+}
+
+.header p,
+.stat-label,
+.results-count,
+.movie-info p,
+.badge-planned,
+.empty-state {
+  color: #aaa;
+}
+
+.stats,
+.movie-card {
+  border-color: #444;
+}
+
+input {
+  background: #181818;
+  color: #eee;
+  border-color: #555;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+.button,
+.filter-button {
+  background: #333;
+  color: #eee;
+  border-color: #555;
+}
+
+.button:hover,
+.filter-button:hover {
+  background: #444;
+}
+
+.filter-button.active {
+  background: #505050;
+  border-color: #999;
+}
+
+.badge-watched {
+  color: #8bc995;
+}
+
+.button-delete,
+.error {
+  color: #f19999;
+}
